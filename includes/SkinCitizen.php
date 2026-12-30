@@ -32,6 +32,7 @@ use MediaWiki\Skins\Citizen\Menu\NavigationMenuTransformer;
 use MediaWiki\Skins\Citizen\Menu\PageActions;
 use MediaWiki\Skins\Citizen\Menu\SiteColumnMenu;
 use MediaWiki\SpecialPage\SpecialPageFactory;
+use MediaWiki\Title\NamespaceInfo;
 use MediaWiki\Title\Title;
 use MediaWiki\User\Registration\UserRegistrationLookup;
 use MediaWiki\User\TempUser\TempUserConfig;
@@ -102,6 +103,7 @@ class SkinCitizen extends SkinMustache {
 		private readonly TempUserConfig $tempUserConfig,
 		private readonly SpecialPageFactory $specialPageFactory,
 		private readonly UserRegistrationLookup $userRegistrationLookup,
+		private readonly NamespaceInfo $namespaceInfo,
 		// @phan-suppress-next-line PhanUndeclaredTypeParameter,PhanUndeclaredTypeProperty
 		private readonly ?MobileContext $mfContext,
 		array $options = []
@@ -266,6 +268,7 @@ class SkinCitizen extends SkinMustache {
 				$this->userIdentityLookup,
 				$this->userRegistrationLookup,
 				$this->languageConverterFactory,
+				$this->namespaceInfo,
 				$lang,
 				$localizer,
 				$out,
