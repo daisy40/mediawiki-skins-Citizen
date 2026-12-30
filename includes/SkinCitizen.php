@@ -100,6 +100,7 @@ class SkinCitizen extends SkinMustache {
 		private readonly TempUserConfig $tempUserConfig,
 		private readonly SpecialPageFactory $specialPageFactory,
 		private readonly UserRegistrationLookup $userRegistrationLookup,
+		private readonly NamespaceInfo $namespaceInfo,
 		// @phan-suppress-next-line PhanUndeclaredTypeParameter,PhanUndeclaredTypeProperty
 		private readonly ?MobileContext $mfContext,
 		array $options = []
@@ -256,6 +257,7 @@ class SkinCitizen extends SkinMustache {
 				$this->genderCache,
 				$this->userRegistrationLookup,
 				$this->languageConverterFactory,
+				$this->namespaceInfo,
 				$lang,
 				$localizer,
 				$out,
